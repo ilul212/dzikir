@@ -1,0 +1,2 @@
+# dzikir
+versi pertama
