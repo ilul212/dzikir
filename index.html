@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Penghitung Dzikir</title>
+<style>
+body{font:16px system-ui;text-align:center;margin:0;padding:6vh 16px}
+h2{font-size:72px;margin:10px}
+#b{width:min(70vw,280px);height:min(70vw,280px);border-radius:50%;border:0;background:#0a7;color:#fff;font-size:28px;margin:20px}
+#b:active{background:#086}
+#u{padding:10px 24px;font-size:18px}
+</style>
+<h1>Penghitung Dzikir</h1>
+<h2 id=c>0</h2>
+<div>Target: 33 <span id=s></span></div>
+<button id=b onclick=t(1)>TAP</button><br>
+<button id=u onclick=t(0)>Ulang</button>
+<script>
+let n=0;
+function t(a){
+n=a?n+1:0;
+c.textContent=n;
+s.textContent=n>=33?"✅ Tercapai":"";
+if(a&&n==33)navigator.vibrate&&navigator.vibrate(300)}
+</script>
